@@ -15,11 +15,11 @@ Projects I have contributed to are:
 <!--START_SECTION:waka-->
 
 ```txt
-Python       3 hrs 16 mins         ███████▓░░░░░░░░░░░░░░░░░   30.08 %
-TypeScript   2 hrs 51 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.29 %
-Text         1 hr 12 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.12 %
-YAML         1 hr 9 mins           ██▓░░░░░░░░░░░░░░░░░░░░░░   10.58 %
-Bash         26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 %
+TypeScript    3 hrs 34 mins         ██████▓░░░░░░░░░░░░░░░░░░   27.22 %
+YAML          2 hrs 51 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.79 %
+Other         2 hrs 19 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.76 %
+Markdown      1 hr 37 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.44 %
+Python        55 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.10 %
 ```
 
 <!--END_SECTION:waka-->
